@@ -1,0 +1,15 @@
+.DS_Store
+node_modules
+.claude
+__pycache__/
+build
+CLAUDE.md
+.env
+*.log
+dist
+.pytest_cache
+.venv/
+coverage.*
+tmp/
+*~
+/.env.local

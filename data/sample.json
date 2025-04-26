@@ -1,0 +1,17 @@
+{
+  "title": "Yosemite Weekend",
+  "start": "2025-05-17",
+  "end": "2025-05-19",
+  "notes": "Quick loop to stretch legs and test gear.",
+  "segments": [
+    {"origin": "Tunnel View", "destination": "Glacier Point", "distance_km": 14.2, "elevation_m": 890}
+  ],
+  "packing": [
+    {"name": "Water", "quantity": 2, "cost": 0.0},
+    {"name": "Snacks", "quantity": 6, "cost": 12.5}
+  ],
+  "budget": {"currency": "USD", "items": [
+    {"name": "Park Pass", "quantity": 1, "cost": 35.0}
+  ]}
+}
+
