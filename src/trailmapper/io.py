@@ -1,6 +1,7 @@
 import json
 from pathlib import Path
 from .models import Trip, Segment, PackingItem, Budget
+from .formatting import km, meters
 
 
 def load_trip(path: str) -> Trip:
@@ -59,7 +60,7 @@ def export_itinerary(trip: Trip) -> str:
         lines.append("Segments:")
         for idx, s in enumerate(trip.segments, 1):
             lines.append(
-                f"  {idx}. {s.origin} → {s.destination} | {s.distance_km:.1f} km, Δ {s.elevation_m:.0f} m"
+                f"  {idx}. {s.origin} → {s.destination} | {km(s.distance_km)}, Δ {meters(s.elevation_m)}"
             )
     if trip.packing:
         lines.append("")
@@ -69,4 +70,3 @@ def export_itinerary(trip: Trip) -> str:
     lines.append("")
     lines.append(f"Budget total: {trip.budget.total():.2f} {trip.budget.currency}")
     return "\n".join(lines)
-
