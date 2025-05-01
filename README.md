@@ -9,7 +9,7 @@ This repo is intentionally lightweight: just plain Python and JSON files. No bui
 - Add segments (origin, destination, distance, elevation)
 - Track packing items and cost
 - Quick budget summary per trip
-- Export a compact text itinerary
+- Export a compact text itinerary (uses small formatting helpers)
 
 ## Layout
 - `src/trailmapper/` core logic
@@ -26,4 +26,3 @@ python -m trailmapper.cli budget --trip data/yosemite.json
 
 ## Notes
 This is a personal learning project built incrementally. Commits are small and narrative, reflecting weekend progress.
-
