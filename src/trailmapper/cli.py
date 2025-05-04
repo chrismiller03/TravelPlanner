@@ -30,6 +30,7 @@ def cmd_add_item(args: argparse.Namespace) -> None:
 
 def cmd_budget(args: argparse.Namespace) -> None:
     trip = load_trip(args.trip)
+    # round to two decimals for cleaner output
     print(f"Total: {trip.budget.total():.2f} {trip.budget.currency}")
 
 
@@ -88,4 +89,3 @@ def main(argv=None):
 
 if __name__ == "__main__":
     main()
-
