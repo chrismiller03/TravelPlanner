@@ -2,7 +2,7 @@
   "title": "Yosemite Weekend",
   "start": "2025-05-17",
   "end": "2025-05-19",
-  "notes": "Quick loop to stretch legs and test gear.",
+  "notes": "Quick loop to stretch legs and test gear. Bring bug spray.",
   "segments": [
     {"origin": "Tunnel View", "destination": "Glacier Point", "distance_km": 14.2, "elevation_m": 890}
   ],
@@ -14,4 +14,3 @@
     {"name": "Park Pass", "quantity": 1, "cost": 35.0}
   ]}
 }
-
