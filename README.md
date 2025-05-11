@@ -24,5 +24,7 @@ python -m trailmapper.cli add-segment --trip data/yosemite.json \
 python -m trailmapper.cli budget --trip data/yosemite.json
 ```
 
+Tip: keep trips under `data/` and commit them over time to track planning history.
+
 ## Notes
 This is a personal learning project built incrementally. Commits are small and narrative, reflecting weekend progress.
