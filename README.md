@@ -28,3 +28,4 @@ Tip: keep trips under `data/` and commit them over time to track planning histor
 
 ## Notes
 This is a personal learning project built incrementally. Commits are small and narrative, reflecting weekend progress.
+\n+Roadmap ideas: GPX import, very light map preview via static tiles, CSV export, and CLI autocompletion.
